@@ -7,7 +7,7 @@ Welcome to the sb0t wiki!
 * Linking
 
 ### Development and expansion
-* Scripting
+* [https://github.com/AresChat/sb0t/wiki/Scripting](Scripting)
 * Extensions
 
 ### Tools and websites
