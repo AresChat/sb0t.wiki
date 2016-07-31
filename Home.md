@@ -7,8 +7,8 @@ Welcome to the sb0t wiki!
 * Linking
 
 ### Development and expansion
-Scripting
-Extensions
+* Scripting
+* Extensions
 
 ### Tools and websites
 * Tools
