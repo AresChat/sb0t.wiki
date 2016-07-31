@@ -12,4 +12,4 @@ Welcome to the sb0t wiki!
 
 ### Tools and websites
 * Tools
-* Web client (ib0t)
+* [http://chatrooms.marsproject.net/ib0t/](Web client (ib0t))
