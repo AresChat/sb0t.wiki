@@ -10,7 +10,7 @@
 ```javascript
 var child = node.appendChild("foo");
 child.nodeValue = "bar";
-```javascript
+```
 
 +**attributes**+
 
@@ -40,7 +40,7 @@ child.nodeValue = "bar";
 var xml = new XmlParser();
 xml.create("rootNode");
 print(xml.xml);
-```javascript
+```
 
 +**getNodesByName**+
 
@@ -53,7 +53,7 @@ var nodes = node.getNodesByName("foo");
 
 for (var i = 0; i < nodes.length; i++)
     print(nodes[i](i).nodeValue);
-```javascript
+```
 
 +**load**+
 
@@ -64,7 +64,7 @@ for (var i = 0; i < nodes.length; i++)
 ```javascript
 var xml = new XmlParser();
 xml.load("myfile.xml");
-```javascript
+```
 
 +**nodeName**+
 
@@ -93,7 +93,7 @@ xml.load("myfile.xml");
 ```javascript
 var node = xml.getNodesByName("foo")[0](0);
 node.parent.removeChild(node);
-```javascript
+```
 
 +**xml**+
 
