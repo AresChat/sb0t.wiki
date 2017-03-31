@@ -7,9 +7,9 @@
 **Return:** string
 **Description:** Get the username of the bot
 
-{code:javascript}
+```javascript
 print("bot is called " + Room.botName);
-{code:javascript}
+```
 
 +**clearUrl**+
 
@@ -17,9 +17,9 @@ print("bot is called " + Room.botName);
 **Return:** void
 **Description:** Clear the url tag
 
-{code:javascript}
+```javascript
 Room.clearUrl();
-{code:javascript}
+```
 
 +**customNames**+
 
@@ -27,13 +27,13 @@ Room.clearUrl();
 **Return:** bool
 **Description:** Get or set whether or not users can have custom names
 
-{code:javascript}
+```javascript
 if (!Room.customNames)
 {
     Room.customNames = true;
     print("custom names are now available");
 }
-{code:javascript}
+```
 
 +**externalIp**+
 
@@ -41,9 +41,9 @@ if (!Room.customNames)
 **Return:** string
 **Description:** Get the room's ip address
 
-{code:javascript}
+```javascript
 print("room ip: " + Room.externalIp);
-{code:javascript}
+```
 
 +**hashlink**+
 
@@ -51,9 +51,9 @@ print("room ip: " + Room.externalIp);
 **Return:** string
 **Description:** Get the room's hashlink
 
-{code:javascript}
+```javascript
 print("room hashlink: " + Room.hashlink);
-{code:javascript}
+```
 
 +**name**+
 
@@ -61,9 +61,9 @@ print("room hashlink: " + Room.hashlink);
 **Return:** string
 **Description:** Get the room's name
 
-{code:javascript}
+```javascript
 print("room name: " + Room.name);
-{code:javascript}
+```
 
 +**port**+
 
@@ -71,9 +71,9 @@ print("room name: " + Room.name);
 **Return:** int
 **Description:** Get the room's port
 
-{code:javascript}
+```javascript
 print("room port: " + Room.port);
-{code:javascript}
+```
 
 +**setUrl**+
 
@@ -81,11 +81,11 @@ print("room port: " + Room.port);
 **Return:** void
 **Description:** Set the url tag
 
-{code:javascript}
+```javascript
 var address = "http://codeplex.com";
 var text = "codeplex";
 Room.setUrl(address, text);
-{code:javascript}
+```
 
 +**startTime**+
 
@@ -93,9 +93,9 @@ Room.setUrl(address, text);
 **Return:** double
 **Description:** Get the room's start time
 
-{code:javascript}
+```javascript
 print("room started at " + new Date(Room.startTime * 1000));
-{code:javascript}
+```
 
 +**topic**+
 
@@ -103,10 +103,10 @@ print("room started at " + new Date(Room.startTime * 1000));
 **Return:** string
 **Description:** Get or set the main room topic
 
-{code:javascript}
+```javascript
 Room.topic = "hello world";
 print("room topic: " + Room.topic);
-{code:javascript}
+```
 
 +**version**+
 
@@ -114,6 +114,6 @@ print("room topic: " + Room.topic);
 **Return:** int
 **Description:** Get the script model version for this server
 
-{code:javascript}
+```javascript
 print("Object model: " + Room.version);
-{code:javascript}
+```

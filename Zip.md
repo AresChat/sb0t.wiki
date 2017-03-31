@@ -7,10 +7,10 @@
 **Return:** string
 **Description:** Compress a string using ziplib
 
-{code:javascript}
+```javascript
 var text = "this is some text which i will now attempt to compress using ziplib";
 text = Zip.compress(text);
-{code:javascript}
+```
 
 +**uncompress**+
 
@@ -18,8 +18,8 @@ text = Zip.compress(text);
 **Return:** string
 **Description:** Uncompress a string using ziplib
 
-{code:javascript}
+```javascript
 var text = "this is some text which i will now attempt to compress using ziplib";
 text = Zip.compress(text);
 text = Zip.uncompress(text);
-{code:javascript}
+```

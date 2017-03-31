@@ -5,7 +5,7 @@
 
 **Description:** Download a HTML document and print it to the room
 
-{code:javascript}
+```javascript
 var http = new HttpRequest();
 http.src = "http://www.google.com/";
 
@@ -21,7 +21,7 @@ http.oncomplete = function (e)
 }
 
 http.download();
-{code:javascript}
+```
 
 +**accept**+
 
@@ -35,13 +35,13 @@ http.download();
 **Return:** bool
 **Description:** Begin async download of the source file
 
-{code:javascript}
+```javascript
 // with arg
 http.download("user defined message);
 
 // without arg
 http.download();
-{code:javascript}
+```
 
 +**header**+
 
@@ -49,9 +49,9 @@ http.download();
 **Return:** bool
 **Description:** Add a user defined Http header to your request
 
-{code:javascript}
+```javascript
 http.header("connection", "keep-alive");
-{code:javascript}
+```
 
 +**host**+
 

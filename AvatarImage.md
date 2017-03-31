@@ -13,10 +13,10 @@
 **Return:** bool
 **Description:** Returns true if the object contains a valid avatar
 
-{code:javascript}
+```javascript
 if (userobj.avatar.exists)
     print(userobj.name + " has an avatar");
-{code:javascript}
+```
 
 +**save**+
 
@@ -24,9 +24,9 @@ if (userobj.avatar.exists)
 **Return:** bool
 **Description:** Save an avatar to a file
 
-{code:javascript}
+```javascript
 userobj.avatar.save("myAvatar.jpg");
-{code:javascript}
+```
 
 +**toScribble**+
 
@@ -34,6 +34,6 @@ userobj.avatar.save("myAvatar.jpg");
 **Return:** ScribbleImage
 **Description:** Convert an avatar into a scribble
 
-{code:javascript}
+```javascript
 userobj.scribble(userobj.avatar.toScribble());
-{code:javascript}
+```

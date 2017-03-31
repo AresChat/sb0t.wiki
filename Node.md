@@ -7,10 +7,10 @@
 **Return:** Node
 **Description:** Add a new child element to this node
 
-{code:javascript}
+```javascript
 var child = node.appendChild("foo");
 child.nodeValue = "bar";
-{code:javascript}
+```
 
 +**attributes**+
 
@@ -30,12 +30,12 @@ child.nodeValue = "bar";
 **Return:** NodeCollection
 **Description:** Get a collection of child elements for this node with a specific name
 
-{code:javascript}
+```javascript
 var nodes = node.getNodesByName("foo");
 
 for (var i = 0; i < nodes.length; i++)
     print(nodes[i](i).nodeValue);
-{code:javascript}
+```
 
 +**nodeName**+
 
@@ -61,7 +61,7 @@ for (var i = 0; i < nodes.length; i++)
 **Return:** bool
 **Description:** Remove a child from this node
 
-{code:javascript}
+```javascript
 var node = xml.getNodesByName("foo")[0](0);
 node.parent.removeChild(node);
-{code:javascript}
+```

@@ -5,7 +5,7 @@
 
 **Description:** Create a List object to contain a collection of mixed objects.
 
-{code:javascript}
+```javascript
 var list = new List();
 list.add(1);
 list.addRange(2, 3, 4, 5);
@@ -20,7 +20,7 @@ list.removeAll(function (q) { return q > 4; });
 
 for (var i = 0; i < list.length; i++)
     print(list[i](i));
-{code:javascript}
+```
 
 +**add**+
 
@@ -28,10 +28,10 @@ for (var i = 0; i < list.length; i++)
 **Return:** int
 **Description:** Add a new element to the list
 
-{code:javascript}
+```javascript
 list = new List();
 list.add(12345);
-{code:javascript}
+```
 
 +**addRange**+
 
@@ -39,10 +39,10 @@ list.add(12345);
 **Return:** int
 **Description:** Add a number of elements to the list
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 5);
-{code:javascript}
+```
 
 +**clear**+
 
@@ -50,11 +50,11 @@ list.addRange(1, 2, 3, 4, 5);
 **Return:** int
 **Description:** Remove all elements from the list
 
-{code:javascript}
+```javascript
 list = new List();
 list.add(12345);
 list.clear();
-{code:javascript}
+```
 
 +**count**+
 
@@ -62,11 +62,11 @@ list.clear();
 **Return:** int
 **Description:** Get the number of elements contained in the list
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 5);
 print("there are " + list.count + " elements in this list");
-{code:javascript}
+```
 
 +**find**+
 
@@ -74,12 +74,12 @@ print("there are " + list.count + " elements in this list");
 **Return:** mixed
 **Description:** Get the first element matching a query
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50);
 item = list.find(function (q) { return q > 4; });
 print(item);
-{code:javascript}
+```
 
 +**findAll**+
 
@@ -87,12 +87,12 @@ print(item);
 **Return:** List
 **Description:** Get a List of all elements matching a query
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50);
 list2 = list.findAll(function (q) { return q > 3; });
 print("found " + list2.count + " items");
-{code:javascript}
+```
 
 +**findIndex**+
 
@@ -100,12 +100,12 @@ print("found " + list2.count + " items");
 **Return:** int
 **Description:** Get the index of the first element matching a query
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50);
 index = list.findIndex(function (q) { return q > 3; });
 print(list[index](index));
-{code:javascript}
+```
 
 +**findLastIndex**+
 
@@ -113,12 +113,12 @@ print(list[index](index));
 **Return:** int
 **Description:** Get the index of the last element matching a query
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50);
 index = list.findIndex(function (q) { return q > 3; });
 print(list[index](index));
-{code:javascript}
+```
 
 +**getRange**+
 
@@ -126,14 +126,14 @@ print(list[index](index));
 **Return:** List
 **Description:** Get a list of elements between a certain index range
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50);
 list2 = list.getRange(0, 2);
 
 for (var i = 0; i < list2.length; i++)
     print(list2[i](i)); // 1 and 2
-{code:javascript}
+```
 
 +**indexOf**+
 
@@ -141,12 +141,12 @@ for (var i = 0; i < list2.length; i++)
 **Return:** int
 **Description:** Get the index of the first element which equals an object
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 index = list.indexOf(3);
 print(index); // 2
-{code:javascript}
+```
 
 +**insert**+
 
@@ -154,11 +154,11 @@ print(index); // 2
 **Return:** int
 **Description:** Insert an element into the list
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 list.insert(0, "foo"); // list is now ["foo", 1, 2, 3, 4, 50, 3](_foo_,-1,-2,-3,-4,-50,-3)
-{code:javascript}
+```
 
 +**insertRange**+
 
@@ -166,11 +166,11 @@ list.insert(0, "foo"); // list is now ["foo", 1, 2, 3, 4, 50, 3](_foo_,-1,-2,-3,
 **Return:** int
 **Description:** Insert a number of elements into the list
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 list.insertRange(0, "foo", "bar"); // list is now ["foo", "bar", 1, 2, 3, 4, 50, 3](_foo_,-_bar_,-1,-2,-3,-4,-50,-3)
-{code:javascript}
+```
 
 +**join**+
 
@@ -178,11 +178,11 @@ list.insertRange(0, "foo", "bar"); // list is now ["foo", "bar", 1, 2, 3, 4, 50,
 **Return:** String
 **Description:** Join all the elements in the list into a string
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 print(list.join(":"); // "1:2:3:4:50:3"
-{code:javascript}
+```
 
 +**lastIndexOf**+
 
@@ -190,12 +190,12 @@ print(list.join(":"); // "1:2:3:4:50:3"
 **Return:** int
 **Description:** Get the index of the last element which equals an object
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 index = list.lastIndexOf(3);
 print(index); // 5
-{code:javascript}
+```
 
 +**length**+
 
@@ -209,11 +209,11 @@ print(index); // 5
 **Return:** int
 **Description:** Remove the first element which equals an object
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 list.remove(3); // list now [1, 2, 4, 50, 3](1,-2,-4,-50,-3)
-{code:javascript}
+```
 
 +**removeAll**+
 
@@ -221,11 +221,11 @@ list.remove(3); // list now [1, 2, 4, 50, 3](1,-2,-4,-50,-3)
 **Return:** int
 **Description:** Remove all elements that match a query
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 list.removeAll(function (q) { return q > 3; }); // list now [1, 2](1,-2)
-{code:javascript}
+```
 
 +**removeAt**+
 
@@ -233,11 +233,11 @@ list.removeAll(function (q) { return q > 3; }); // list now [1, 2](1,-2)
 **Return:** int
 **Description:** Remove an element at a specific index
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 list.removeAt(0); // list now [2, 3, 4, 50, 3](2,-3,-4,-50,-3)
-{code:javascript}
+```
 
 +**removeRange**+
 
@@ -245,11 +245,11 @@ list.removeAt(0); // list now [2, 3, 4, 50, 3](2,-3,-4,-50,-3)
 **Return:** int
 **Description:** Remove a sequence of elements
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3); // remove first 4 elements
 list.removeRange(0, 4); // list now [50, 3](50,-3)
-{code:javascript}
+```
 
 +**reverse**+
 
@@ -257,11 +257,11 @@ list.removeRange(0, 4); // list now [50, 3](50,-3)
 **Return:** bool
 **Description:** Reverse the list elements
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 list.reverse(); // list now [3, 50, 4, 3, 2, 1](3,-50,-4,-3,-2,-1)
-{code:javascript}
+```
 
 +**sort**+
 
@@ -269,9 +269,9 @@ list.reverse(); // list now [3, 50, 4, 3, 2, 1](3,-50,-4,-3,-2,-1)
 **Return:** bool
 **Description:** Sort the list based on a comparison
 
-{code:javascript}
+```javascript
 list = new List();
 list.addRange(1, 2, 3, 4, 50, 3);
 list.sort(function (x, y) { return x > y ? 1 : x < y ? -1 : 0; });
 print(list); // list now [1, 2, 3, 3, 4, 50](1,-2,-3,-3,-4,-50)
-{code:javascript}
+```

@@ -13,10 +13,10 @@
 **Return:** AvatarImage
 **Description:** Get or set the user's avatar
 
-{code:javascript}
+```javascript
 // disable avatar
 user(0).avatar = null;
-{code:javascript}
+```
 
 +**ban**+
 
@@ -24,9 +24,9 @@ user(0).avatar = null;
 **Return:** void
 **Description:** Ban user from chatroom
 
-{code:javascript}
+```javascript
 user(0).ban();
-{code:javascript}
+```
 
 +**browsable**+
 
@@ -70,9 +70,9 @@ user(0).ban();
 **Return:** void
 **Description:** Disconnect user from chatroom
 
-{code:javascript}
+```javascript
 user(0).disconnect();
-{code:javascript}
+```
 
 +**dns**+
 
@@ -188,10 +188,10 @@ user(0).disconnect();
 **Return:** void
 **Description:** Nudge user (requires cb0t)
 
-{code:javascript}
+```javascript
 user(0).nudge(); // sent from bot name
 user(0).nudge(userobj.name); // sent from my name
-{code:javascript}
+```
 
 +**orgName**+
 
@@ -223,9 +223,9 @@ user(0).nudge(userobj.name); // sent from my name
 **Return:** void
 **Description:** Redirect user to a different chatroom
 
-{code:javascript}
+```javascript
 user(0).redirect("arlnk://F5fPxdTq8eJeuqSVejGmq4b70iWKGh24K0yiPJVOpciNTNcRlHn6+Hj0bfk=");
-{code:javascript}
+```
 
 +**region**+
 
@@ -245,10 +245,10 @@ user(0).redirect("arlnk://F5fPxdTq8eJeuqSVejGmq4b70iWKGh24K0yiPJVOpciNTNcRlHn6+H
 **Return:** void
 **Description:** Restore user's avatar to original state
 
-{code:javascript}
+```javascript
 user(0).avatar = null; // delete user's avatar
 user(0).restoreAvatar(); // restore user's avatar
-{code:javascript}
+```
 
 +**scribble**+
 
@@ -256,11 +256,11 @@ user(0).restoreAvatar(); // restore user's avatar
 **Return:** void
 **Description:** Send a scribble to this user (requires cb0t)
 
-{code:javascript}
+```javascript
 var scribble = userobj.avatar.toScribble();
 user(0).scribble(scribble); // sent from bot name
 user(0).scribble(userobj.name, scribble); // sent from my name
-{code:javascript}
+```
 
 +**sendEmote**+
 
@@ -268,9 +268,9 @@ user(0).scribble(userobj.name, scribble); // sent from my name
 **Return:** void
 **Description:** Clone user with emote text
 
-{code:javascript}
+```javascript
 user(0).sendEmote("hello world");
-{code:javascript}
+```
 
 +**sendText**+
 
@@ -278,9 +278,9 @@ user(0).sendEmote("hello world");
 **Return:** void
 **Description:** Clone user with regular text
 
-{code:javascript}
+```javascript
 user(0).sendText("hello world");
-{code:javascript}
+```
 
 +**setTopic**+
 
@@ -288,9 +288,9 @@ user(0).sendText("hello world");
 **Return:** void
 **Description:** Set a personal topic for this user
 
-{code:javascript}
+```javascript
 user(0).setTopic("this topic is just for " + user(0).name + " :)");
-{code:javascript}
+```
 
 +**setUrl**+
 
@@ -298,9 +298,9 @@ user(0).setTopic("this topic is just for " + user(0).name + " :)");
 **Return:** void
 **Description:** Set a personal URL tag for this user
 
-{code:javascript}
+```javascript
 user(0).setUrl("http://sb0t5.codeplex.com/", "a tag just for " + user(0).name);
-{code:javascript}
+```
 
 +**version**+
 

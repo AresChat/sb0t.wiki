@@ -7,7 +7,7 @@
 **Return:** int
 **Description:** Get the number of keys contained in this collection
 
-{code:javascript}
+```javascript
 var keys = Registry.getKeys();
 
 for (var i = 0; i < keys.length; i++)
@@ -17,4 +17,4 @@ for (var i = 0; i < keys.length; i++)
     print("key: " + k);
     print("value: " + v);
 }
-{code:javascript}
+```

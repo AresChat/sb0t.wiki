@@ -7,9 +7,9 @@
 **Return:** void
 **Description:** Connect to a link hub
 
-{code:javascript}
+```javascript
 Link.connect("arlnk://F5fPxdTq8eJeuqSVejGmq4b70iWKGh24K0yiPJVOpciNTNcRlHn6+Hj0bfk=");
-{code:javascript}
+```
 
 +**disconnect**+
 
@@ -17,9 +17,9 @@ Link.connect("arlnk://F5fPxdTq8eJeuqSVejGmq4b70iWKGh24K0yiPJVOpciNTNcRlHn6+Hj0bf
 **Return:** void
 **Description:** Disconnect from a link hub
 
-{code:javascript}
+```javascript
 Link.disconnect();
-{code:javascript}
+```
 
 +**externalIp**+
 
@@ -27,9 +27,9 @@ Link.disconnect();
 **Return:** string
 **Description:** Get the ip address of the link hub you are connected to
 
-{code:javascript}
+```javascript
 print("hub ip: " + Link.externalIp);
-{code:javascript}
+```
 
 +**hashlink**+
 
@@ -37,9 +37,9 @@ print("hub ip: " + Link.externalIp);
 **Return:** string
 **Description:** Get the hashlink of the link hub you are connected to
 
-{code:javascript}
+```javascript
 print("hub hashlink: " + Link.hashlink);
-{code:javascript}
+```
 
 +**leaf**+
 
@@ -47,9 +47,9 @@ print("hub hashlink: " + Link.hashlink);
 **Return:** Leaf
 **Description:** Find a link leaf by name or name substring
 
-{code:javascript}
+```javascript
 var leaf = Link.leaf("test room");
-{code:javascript}
+```
 
 +**leaves**+
 
@@ -57,12 +57,12 @@ var leaf = Link.leaf("test room");
 **Return:** void
 **Description:** Action all leaves currently connected to the hub
 
-{code:javascript}
+```javascript
 Link.leaves(function (l)
 {
     print("connected to leaf: " + l.name);
 });
-{code:javascript}
+```
 
 +**linked**+
 
@@ -70,10 +70,10 @@ Link.leaves(function (l)
 **Return:** bool
 **Description:** Determine whether you are currently connected to a hub
 
-{code:javascript}
+```javascript
 if (Link.linked)
     print("you are linking");
-{code:javascript}
+```
 
 +**name**+
 
@@ -81,9 +81,9 @@ if (Link.linked)
 **Return:** string
 **Description:** Get the name of the link hub you are connected to
 
-{code:javascript}
+```javascript
 print("hub name: " + Link.name);
-{code:javascript}
+```
 
 +**port**+
 
@@ -91,6 +91,6 @@ print("hub name: " + Link.name);
 **Return:** int
 **Description:** Get the port of the link hub you are connected to
 
-{code:javascript}
+```javascript
 print("hub port: " + Link.port);
-{code:javascript}
+```

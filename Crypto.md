@@ -8,9 +8,9 @@ Provides functions for hashing strings.
 **Return:** [CryptoResult](CryptoResult)
 **Description:** Calculate the md5 hash of a string
 
-{code:javascript}
+```javascript
 var hash = Crypto.md5hash("hello world");
-{code:javascript}
+```
 
 +**sha1hash**+
 
@@ -18,6 +18,6 @@ var hash = Crypto.md5hash("hello world");
 **Return:** [CryptoResult](CryptoResult)
 **Description:** Calculate the sha1 hash of a string
 
-{code:javascript}
+```javascript
 var hash = Crypto.sha1hash("hello world");
-{code:javascript}
+```

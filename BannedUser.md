@@ -37,10 +37,10 @@
 **Return:** void
 **Description:** Unbans the banned user
 
-{code:javascript}
+```javascript
 // unban everyone
 Users.banned(function (u) { u.unban(); });
-{code:javascript}
+```
 
 +**version**+
 

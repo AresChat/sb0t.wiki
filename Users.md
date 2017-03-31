@@ -7,7 +7,7 @@
 **Return:** void
 **Description:** Action each object in the banned user pool
 
-{code:javascript}
+```javascript
 var text = "anon";
 
 Users.banned(function (u)
@@ -17,7 +17,7 @@ Users.banned(function (u)
 });
 
 print("all anons have been unbanned");
-{code:javascript}
+```
 
 +**linked**+
 
@@ -25,12 +25,12 @@ print("all anons have been unbanned");
 **Return:** void
 **Description:** Action each object in the linked user pool
 
-{code:javascript}
+```javascript
 Users.linked(function (u)
 {
     print(u.name + " is in room: " + u.leaf.name);
 });
-{code:javascript}
+```
 
 +**local**+
 
@@ -38,12 +38,12 @@ Users.linked(function (u)
 **Return:** void
 **Description:** Action each object in the local user pool
 
-{code:javascript}
+```javascript
 Users.local(function (u)
 {
     u.sendText("hello world");
 });
-{code:javascript}
+```
 
 +**records**+
 
@@ -51,7 +51,7 @@ Users.local(function (u)
 **Return:** void
 **Description:** Action each object in the records pool
 
-{code:javascript}
+```javascript
 var text = "anon";
 
 Users.records(function (u)
@@ -59,4 +59,4 @@ Users.records(function (u)
     if (u.name.indexOf(text) == 0)
         print(u.name + " was an anon in this room");
 });
-{code:javascript}
+```

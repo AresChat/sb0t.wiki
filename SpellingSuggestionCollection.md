@@ -7,8 +7,8 @@
 **Return:** int
 **Description:** Get the total number of items in this collection
 
-{code:javascript}
+```javascript
 var word = "worrld";
 var suggestions = Spelling.suggest(word);
 print("found " + suggestions.length + " suggestions");
-{code:javascript}
+```

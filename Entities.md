@@ -6,9 +6,9 @@
 **Return:** string
 **Description:** Convert special HTML entities back to characters
 
-{code:javascript}
+```javascript
 var decoded = Entities.decode("&#169;");
-{code:javascript}
+```
 
 +**encode**+
 
@@ -16,6 +16,6 @@ var decoded = Entities.decode("&#169;");
 **Return:** string
 **Description:** Convert all applicable characters to HTML entities
 
-{code:javascript}
+```javascript
 var encoded = Entities.encode("©");
-{code:javascript}
+```

@@ -7,10 +7,10 @@
 **Return:** string
 **Description:** Get the value for an attribute
 
-{code:javascript}
+```javascript
 var foo = node.attributes.getValue("bar");
 print(foo);
-{code:javascript}
+```
 
 +**length**+
 
@@ -24,9 +24,9 @@ print(foo);
 **Return:** bool
 **Description:** Remove an attribute from this collection
 
-{code:javascript}
+```javascript
 node.attributes.removeValue("foo");
-{code:javascript}
+```
 
 +**setValue**+
 
@@ -34,6 +34,6 @@ node.attributes.removeValue("foo");
 **Return:** bool
 **Description:** Add or replace an attribute in this collection
 
-{code:javascript}
+```javascript
 node.attributes.setValue("foo", "bar");
-{code:javascript}
+```

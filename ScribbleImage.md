@@ -19,9 +19,9 @@
 **Return:** bool
 **Description:** Saves the image contained in this object to a local file in the script's data folder
 
-{code:javascript}
+```javascript
 scribble.save("myscribble.jpg");
-{code:javascript}
+```
 
 +**toAvatar**+
 
@@ -29,7 +29,7 @@ scribble.save("myscribble.jpg");
 **Return:** AvatarImage
 **Description:** Converts the ScribbleImage into an AvatarImage
 
-{code:javascript}
+```javascript
 var av = scribble.toAvatar();
 userobj.avatar = av;
-{code:javascript}
+```

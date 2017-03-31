@@ -7,10 +7,10 @@
 **Return:** bool
 **Description:** Deletes all registry values for this script
 
-{code:javascript}
+```javascript
 if (Registry.clear())
     print("registery cleared");
-{code:javascript}
+```
 
 +**exists**+
 
@@ -18,10 +18,10 @@ if (Registry.clear())
 **Return:** bool
 **Description:** Check if a registry key exists
 
-{code:javascript}
+```javascript
 if (Registry.exists("test"))
     print("test key exists");
-{code:javascript}
+```
 
 +**deleteValue**+
 
@@ -29,9 +29,9 @@ if (Registry.exists("test"))
 **Return:** bool
 **Description:** Delete a value from the registry
 
-{code:javascript}
+```javascript
 Registry.delete("test");
-{code:javascript}
+```
 
 +**getKeys**+
 
@@ -39,12 +39,12 @@ Registry.delete("test");
 **Return:** RegistryKeyCollection
 **Description:** Get a collection of all the registry keys for this script
 
-{code:javascript}
+```javascript
 var keys = Registry.getKeys();
 
 for (var i = 0; i < keys.length; i++)
     print(keys[i](i));
-{code:javascript}
+```
 
 +**getValue**+
 
@@ -52,10 +52,10 @@ for (var i = 0; i < keys.length; i++)
 **Return:** string
 **Description:** Get the value from the registry given a specific key
 
-{code:javascript}
+```javascript
 var value = Registry.getValue("test");
 print(value);
-{code:javascript}
+```
 
 +**setValue**+
 
@@ -63,10 +63,10 @@ print(value);
 **Return:** bool
 **Description:** Set the value of a specific registry key
 
-{code:javascript}
+```javascript
 var value = "hello world";
 var key = "test";
 
 if (Registry.setValue(key, value))
     print("value has been set");
-{code:javascript}
+```

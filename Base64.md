@@ -7,11 +7,11 @@
 **Return:** string
 **Description:** convert a base64 encoded string back to text
 
-{code:javascript}
+```javascript
 var str = "hello";
 var encoded = Base64.encode(str);
 var decoded = Base64.decode(encoded);
-{code:javascript}
+```
 
 +**encode**+
 
@@ -19,7 +19,7 @@ var decoded = Base64.decode(encoded);
 **Return:** string
 **Description:** convert text to a base64 encoded string
 
-{code:javascript}
+```javascript
 var str = "hello";
 var encoded = Base64.encode(str);
-{code:javascript}
+```

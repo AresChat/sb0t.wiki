@@ -7,10 +7,10 @@
 **Return:** bool
 **Description:** Determines whether or not the server contains a database of current channels
 
-{code:javascript}
+```javascript
 if (Channels.available)
     print("channel database is available");
-{code:javascript}
+```
 
 +**enabled**+
 
@@ -18,10 +18,10 @@ if (Channels.available)
 **Return:** bool
 **Description:** Determines whether or not the Room Search feature is enabled
 
-{code:javascript}
+```javascript
 if (!Channels.enabled)
     print("room searching has been switched off");
-{code:javascript}
+```
 
 +**search**+
 
@@ -29,8 +29,8 @@ if (!Channels.enabled)
 **Return:** ChannelCollection
 **Description:** Find a list of channels whose channel names contain a search criteria
 
-{code:javascript}
+```javascript
 var query = "ares":
 var rooms = Channels.search(query);
 print("found " + rooms.length + " rooms containing " + query);
-{code:javascript}
+```

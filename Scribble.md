@@ -5,16 +5,16 @@
 
 **Description:** Create an ScribbleImage object from a local image file
 
-{code:javascript}
+```javascript
 var scribble = new Scribble().load("mypic.jpg");
 user(0).scribble(scribble);
-{code:javascript}
+```
 
 +**Scenario 2**+
 
 **Description:** Create an ScribbleImage object from a remote image file
 
-{code:javascript}
+```javascript
 var scribble = new Scribble();
 scribble.src = "http://www.codeplex.com/mypic.jpg";
 
@@ -25,4 +25,4 @@ scribble.oncomplete = function (e)
 }
 
 scribble.download(0);
-{code:javascript}
+```

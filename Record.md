@@ -7,14 +7,14 @@
 **Return:** void
 **Description:** Retrospectively ban a user who is no longer in the room
 
-{code:javascript}
+```javascript
 // ban all anons who have been in the room
 Users.records(function (u)
 {
     if (u.name.indexOf("anon ") == 0)
         u.ban();
 });
-{code:javascript}
+```
 
 +**dns**+
 

@@ -7,9 +7,9 @@
 **Return:** bool
 **Description:** Add text to the end of an existing data file
 
-{code:javascript}
+```javascript
 File.append("file.txt", "hello");
-{code:javascript}
+```
 
 +**exists**+
 
@@ -17,10 +17,10 @@ File.append("file.txt", "hello");
 **Return:** bool
 **Description:** Determines whether or not a data file currently exists
 
-{code:javascript}
+```javascript
 if (!File.exists("file.txt"))
     print("file not found");
-{code:javascript}
+```
 
 +**kill**+
 
@@ -28,9 +28,9 @@ if (!File.exists("file.txt"))
 **Return:** bool
 **Description:** Delete a data file
 
-{code:javascript}
+```javascript
 File.kill("file.txt");
-{code:javascript}
+```
 
 +**load**+
 
@@ -38,10 +38,10 @@ File.kill("file.txt");
 **Return:** string
 **Description:** Load a data file and return the contents as a string
 
-{code:javascript}
+```javascript
 var str = File.load("file.txt");
 print(str);
-{code:javascript}
+```
 
 +**save**+
 
@@ -49,7 +49,7 @@ print(str);
 **Return:** bool
 **Description:** Save the contents of a string to a data file
 
-{code:javascript}
+```javascript
 var str = "hello";
 File.save("file.txt", str);
-{code:javascript}
+```
