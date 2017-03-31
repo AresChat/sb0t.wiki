@@ -7,10 +7,10 @@
 **Return:** Node
 **Description:** Add a new child element to this node
 
-{code:javascript}
+```javascript
 var child = node.appendChild("foo");
 child.nodeValue = "bar";
-{code:javascript}
+```javascript
 
 +**attributes**+
 
@@ -36,11 +36,11 @@ child.nodeValue = "bar";
 **Return:** bool
 **Description:** Manually create a new XML document within the XmlParser object
 
-{code:javascript}
+```javascript
 var xml = new XmlParser();
 xml.create("rootNode");
 print(xml.xml);
-{code:javascript}
+```javascript
 
 +**getNodesByName**+
 
@@ -48,12 +48,12 @@ print(xml.xml);
 **Return:** NodeCollection
 **Description:** Get a collection of child elements for this node with a specific name
 
-{code:javascript}
+```javascript
 var nodes = node.getNodesByName("foo");
 
 for (var i = 0; i < nodes.length; i++)
     print(nodes[i](i).nodeValue);
-{code:javascript}
+```javascript
 
 +**load**+
 
@@ -61,10 +61,10 @@ for (var i = 0; i < nodes.length; i++)
 **Return:** bool
 **Description:** Load a XML document into the XmlParser
 
-{code:javascript}
+```javascript
 var xml = new XmlParser();
 xml.load("myfile.xml");
-{code:javascript}
+```javascript
 
 +**nodeName**+
 
@@ -90,10 +90,10 @@ xml.load("myfile.xml");
 **Return:** bool
 **Description:** Remove a child from this node
 
-{code:javascript}
+```javascript
 var node = xml.getNodesByName("foo")[0](0);
 node.parent.removeChild(node);
-{code:javascript}
+```javascript
 
 +**xml**+
 
