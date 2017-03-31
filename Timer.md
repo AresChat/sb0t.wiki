@@ -5,7 +5,7 @@
 
 **Description:** Print a message every 2 seconds for 10 cycles
 
-{code:javascript}
+```javascript
 var cycle = 0;
 
 var timer = new Timer();
@@ -22,4 +22,4 @@ timer.oncomplete = function ()
 }
 
 timer.start();
-{code:javascript}
+```
