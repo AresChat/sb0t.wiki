@@ -3,8 +3,8 @@
 
 
 * **Static classes**
-	* [[[Global|Global]|[Global|Global]]]
-	* [[[Base64|Base64]|[Base64|Base64]]]
+	* [[Global|Global]]
+	* [[Base64|Base64]]
 	* [[Channels|Channels]]
 	* [[File|File]]
 	* [[Hashlink|Hashlink]]
@@ -49,4 +49,4 @@
 	* [[XmlParser|XmlParser]]
 
 * **Events**
-	* [[Event List|Event List]]
+	* [[Events List|Events List]]
