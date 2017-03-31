@@ -3,7 +3,7 @@
 
 +**Function signatures and comments**+
 
-{code:javascript}
+```javascript
 // fires when text is received (unaltered)
 function onTextReceived(userobj, text) { }
 
@@ -138,4 +138,4 @@ function onLeafPart(leaf) { }
 
 // fires when your admin command was refused
 function onLinkedAdminDisabled(leaf, userobj) { }
-{code:javascript}
+```
