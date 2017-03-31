@@ -1,121 +1,126 @@
-# <u>**Filters**</u>
+# +Filters+
 
-### _<u>**Word Filters**</u>_
 
-**Type:** Muzzle  
+_+**Word Filters**+_
+
+**Type:** Muzzle
 **Description:** Muzzle a user if they type a word
 
-**Type:** Kill  
+**Type:** Kill
 **Description:** Disconnect a user if they type a filtered word (also in PM)
 
-**Type:** Ban  
+**Type:** Ban
 **Description:** Ban a user if they type a filtered word (also in PM)
 
-**Type:** Censor  
+**Type:** Censor
 **Description:** Suppress a user's message if it contains a filtered word
 
-**Type:** PM  
+**Type:** PM
 **Description:** PM a user if they type a filtered word
 
-**Type:** Move  
+**Type:** Move
 **Description:** Change a user's vroom if they type a filtered word
 
-**Type:** Redirect  
+**Type:** Redirect
 **Description:** Redirect a user to a different chatroom if they type a filtered word (also in PM)
 
-**Type:** Announce  
+**Type:** Announce
 **Description:** Print an announcement if a user types a filtered word
 
-**Type:** Clone  
+**Type:** Clone
 **Description:** Clone a user if they type a filtered word
 
-**Type:** Replace  
+**Type:** Replace
 **Description:** Replace a filtered word in user's message
 
-**Type:** Echo  
+**Type:** Echo
 **Description:** Echo a user if they type a filtered word
 
-**Type:** Scribble  
+**Type:** Scribble
 **Description:** Scribble an image if they type a filtered word
 
-### _<u>**Join Filters**</u>_
 
-**Type:** DisableAvatar  
+
+_+**Join Filters**+_
+
+**Type:** DisableAvatar
 **Description:** Disable a user's avatar if their name or ip is filtered
 
-**Type:** Censor  
+**Type:** Censor
 **Description:** Remove letters or numbers from user names
 
-**Type:** Vspy  
+**Type:** Vspy
 **Description:** Add a user to vspy if their name or ip is filtered
 
-**Type:** AntiFlood  
+**Type:** AntiFlood
 **Description:** Prevent a user from flooding if their name or ip is filtered
 
-**Type:** IPSend  
+**Type:** IPSend
 **Description:** Add a user to ipsend if their name or ip is filtered
 
-**Type:** LogSend  
+**Type:** LogSend
 **Description:** Add a user to logsend if their name or ip is filtered
 
-**Type:** BanSend  
+**Type:** BanSend
 **Description:** Add a user to bansend if their name or ip is filtered
 
-**Type:** PortBan  
+**Type:** PortBan
 **Description:** Reject a user if their port is filtered
 
-**Type:** IPBan  
+**Type:** IPBan
 **Description:** Reject a user if their ip is filtered
 
-**Type:** NameBan  
+**Type:** NameBan
 **Description:** Reject a user if their name contains a filter
 
-**Type:** DNSBan  
+**Type:** DNSBan
 **Description:** Reject a user if their DNS contains a filter
 
-**Type:** VersionBan  
+**Type:** VersionBan
 **Description:** Reject a user if their client version contains a filter
 
-**Type:** Move  
+**Type:** Move
 **Description:** Move a user to a different vroom if their name or ip is filtered
 
-**Type:** Redirect  
+**Type:** Redirect
 **Description:** Redirect a user to a different chatroom if their name or ip is filtered
 
-**Type:** PM  
+**Type:** PM
 **Description:** PM a user if their name or ip is filtered
 
-**Type:** Announce  
+**Type:** Announce
 **Description:** Send an announcement if a user's name or ip is filtered
 
-**Type:** Clone  
+**Type:** Clone
 **Description:** Clone a user if their name or ip is filtered
 
-**Type:** ChangeName  
+**Type:** ChangeName
 **Description:** Change a user's name if their name or ip is filtered
 
-**Type:** ReserveName  
+**Type:** ReserveName
 **Description:** Reject a user if they attempt to join using a reserved user name
 
-**Type:** ChangeMessage  
+**Type:** ChangeMessage
 **Description:** Change a user's personal message if their name or ip is filtered
 
-**Type:** Scribble  
+**Type:** Scribble
 **Description:** Scribble an image if their name or ip is filtered
 
-### _<u>**File Filters**</u>_
 
-**Type:** Kill  
+
+_+**File Filters**+_
+
+**Type:** Kill
 **Description:** Disconnect a user if they share a filtered file
 
-**Type:** Ban  
+**Type:** Ban
 **Description:** Ban a user if they share a filtered file
 
-**Type:** PM  
+**Type:** PM
 **Description:** PM a user if they share a filtered file
 
-**Type:** Announce  
+**Type:** Announce
 **Description:** Send an announcement if a user shares a filtered file
 
-**Type:** Clone  
+**Type:** Clone
 **Description:** Clone a user if they share a filtered file
