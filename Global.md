@@ -7,10 +7,10 @@
 **Return:** void
 **Description:** Load a subscript into the current script
 
-{code:javascript}
+```javascript
 print("loading script.js...");
 include("script.js");
-{code:javascript}
+```
 
 +**includeAll**+
 
@@ -18,10 +18,10 @@ include("script.js");
 **Return:** void
 **Description:** Include all files with a .js extension in the script's folder
 
-{code:javascript}
+```javascript
 print("loading all subscripts...");
 includeAll();
-{code:javascript}
+```
 
 +**print**+
 
@@ -29,7 +29,7 @@ includeAll();
 **Return:** void
 **Description:** send red text announcement to a target user or broadcast
 
-{code:javascript}
+```javascript
 // to all users
 print("hello");
 
@@ -38,7 +38,7 @@ print(0, "hello");
 
 // to a target user
 print(user(0), "hello");
-{code:javascript}
+```
 
 +**scriptName**+
 
@@ -46,9 +46,9 @@ print(user(0), "hello");
 **Return:** string
 **Description:** The name of the script that called this function
 
-{code:javascript}
+```javascript
 print("this script is called " + scriptName());
-{code:javascript}
+```
 
 +**sendEmote**+
 
@@ -56,12 +56,12 @@ print("this script is called " + scriptName());
 **Return:** void
 **Description:** Send an emote message to a target user
 
-{code:javascript}
+```javascript
 var target = user(0);
 var sender = Room.botName;
 var text = "hello";
 sendEmote(target, sender, text);
-{code:javascript}
+```
 
 +**sendPM**+
 
@@ -69,12 +69,12 @@ sendEmote(target, sender, text);
 **Return:** void
 **Description:** Send a private message to a target user
 
-{code:javascript}
+```javascript
 var target = user(0);
 var sender = Room.botName;
 var text = "hello";
 sendPM(target, sender, text);
-{code:javascript}
+```
 
 +**sendText**+
 
@@ -82,12 +82,12 @@ sendPM(target, sender, text);
 **Return:** void
 **Description:** Send a public message to a target user
 
-{code:javascript}
+```javascript
 var target = user(0);
 var sender = Room.botName;
 var text = "hello";
 sendText(target, sender, text);
-{code:javascript}
+```
 
 +**tickCount**+
 
@@ -95,9 +95,9 @@ sendText(target, sender, text);
 **Return:** double
 **Description:** An accurate representation of the number of milliseconds which have passed since the server session began
 
-{code:javascript}
+```javascript
 var ticks = tickCount();
-{code:javascript}
+```
 
 +**user**+
 
@@ -105,10 +105,10 @@ var ticks = tickCount();
 **Return:** User
 **Description:** Find a user by name or id
 
-{code:javascript}
+```javascript
 // find user by id
 var u = user(0);
 
 // find user by name or name substring
 var u = user("anon");
-{code:javascript}
+```
