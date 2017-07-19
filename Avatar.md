@@ -1,18 +1,18 @@
-# +Avatar+
+# **Avatar**
 
 
-+**Scenario 1**+
+### **Scenario 1**
 
-**Description:** Create an AvatarImage object from a local image file
+**Description:** Create an `AvatarImage` object from a local image file
 
 ```javascript
 var av = new Avatar().load("mypic.jpg");
 user(0).avatar = av;
 ```
 
-+**Scenario 2**+
+### **Scenario 2**
 
-**Description:** Create an AvatarImage object from a remote image file
+**Description:** Create an `AvatarImage` object from a remote image file
 
 ```javascript
 var av = new Avatar();
