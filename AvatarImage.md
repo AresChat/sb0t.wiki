@@ -1,13 +1,13 @@
-# +AvatarImage+
+# **AvatarImage**
 
 
-+**arg**+
+### **arg**
 
 **Type:** Property (read only)
 **Return:** string
 **Description:** A user defined code tag
 
-+**exists**+
+### **exists**
 
 **Type:** Property (read only)
 **Return:** bool
@@ -18,7 +18,7 @@ if (userobj.avatar.exists)
     print(userobj.name + " has an avatar");
 ```
 
-+**save**+
+### **save**
 
 **Type:** Function
 **Return:** bool
@@ -28,7 +28,7 @@ if (userobj.avatar.exists)
 userobj.avatar.save("myAvatar.jpg");
 ```
 
-+**toScribble**+
+### **toScribble**
 
 **Type:** Function
 **Return:** ScribbleImage
