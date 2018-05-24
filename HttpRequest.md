@@ -16,7 +16,7 @@ http.oncomplete = function (e)
         var lines = this.page.split("\n");
 
         for (var i = 0; i < lines.length; i++)
-            print(lines[i](i));
+            print(lines[i]);
     }
 }
 
