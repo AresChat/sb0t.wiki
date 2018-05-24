@@ -37,7 +37,7 @@ http.download();
 
 ```javascript
 // with arg
-http.download("user defined message);
+http.download("user defined message");
 
 // without arg
 http.download();
